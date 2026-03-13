@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+<title>MovieFlix</title>
+
+</head>
+
+<body class="bg-black text-white">
+
+<header class="sticky relative top-0 z-50 flex flex-col md:flex-row justify-between items-center px-6 md:px-10 py-4 bg-black gap-4">
+
+<h1 class="text-red-600 text-xl md:text-2xl font-bold">MovieFlix</h1>
+
+<nav class="flex flex-wrap justify-center ml-[25px] gap-4 md:space-x-6 text-sm md:text-base">
+<a href="#" class="hover:text-red-500 text-lg">Home</a>
+<a href="#" class="hover:text-red-500 text-lg">Movies</a>
+<a href="#" class="hover:text-red-500 text-lg">Series</a>
+<a href="#" class="hover:text-red-500 text-lg">My List</a>
+</nav>
+
+<div class="flex items-center gap-4">
+
+<!-- Search Container -->
+<div class="relative">
+
+<input 
+type="text" 
+placeholder="Search movies..."
+class="bg-gray-800 text-white pl-10 pr-4 py-2 rounded outline-none text-sm w-48 md:w-64"
+/>
+
+<img 
+src="https://img.icons8.com/pastel-glyph/128/737373/search--v1.png"
+class="w-4 absolute left-3 top-1/2 -translate-y-1/2"
+>
+
+</div>
+
+<i class="fa-solid fa-user text-lg"></i>
+
+</div>
+
+</header>
+
+<!-- HERO -->
+<section class="h-[50vh] md:h-[60vh] flex items-center px-6 md:px-10 bg-cover bg-center"
+style="background-image:url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80')">
+
+<div class="max-w-md md:max-w-lg">
+
+<h2 class="text-2xl md:text-4xl font-bold mb-4">Featured Movie</h2>
+
+<p class="mb-6 text-sm md:text-base">
+Watch the best movies anytime.
+</p>
+
+<button class="bg-red-600 px-4 md:px-6 py-2 md:py-3 flex items-center gap-2 rounded hover:bg-red-700">
+<img width="60" height="60" src="https://img.icons8.com/doodle-line/60/play.png" alt="play" class="w-[27px]"/>
+
+Play
+
+</button>
+
+</div>
+</section>
+<!-- HERO CAROUSEL LEFT-RIGHT -->
+<section class="relative h-[60vh] md:h-[70vh] bg-black px-6 md:px-10 py-6">
+
+  <h2 class="text-2xl md:text-4xl font-bold mb-4 text-red-600">Featured Movies</h2>
+
+  <div class="relative">
+
+    <!-- Scrollable Movies -->
+    <div id="carousel" class="flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-smooth hide-scrollbar cursor-grab">
+      
+      <!-- Movie items (all 10) -->
+      <div class="flex-shrink-0 w-48 md:w-56 lg:w-64 snap-start relative group">
+        <img src="https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg" class="rounded-lg w-full h-[280px] md:h-[320px] object-cover hover:scale-105 transition">
+        <div class="absolute bottom-2 left-2 font-bold text-red-500 text-sm md:text-base">Joker</div>
+      </div>
+
+      <div class="flex-shrink-0 w-48 md:w-56 lg:w-64 snap-start relative group">
+        <img src="https://image.tmdb.org/t/p/w500/9Gtg2DzBhmYamXBS1hKAhiwbBKS.jpg" class="rounded-lg w-full h-[280px] md:h-[320px] object-cover hover:scale-105 transition">
+        <div class="absolute bottom-2 left-2 text-white font-semibold text-sm md:text-base">Doctor Strange
+            
+        </div>
+      </div>
+
+      <div class="flex-shrink-0 w-48 md:w-56 lg:w-64 snap-start relative group">
+        <img src="https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg" class="rounded-lg w-full h-[280px] md:h-[320px] object-cover hover:scale-105 transition">
+        <div class="absolute bottom-2 left-2 text-white font-semibold text-sm md:text-base">Shawshank redemption</div>
+      </div>
+
+      <div class="flex-shrink-0 w-48 md:w-56 lg:w-64 snap-start relative group">
+        <img src="https://image.tmdb.org/t/p/w500/bOGkgRGdhrBYJSLpXaxhXVstddV.jpg" class="rounded-lg w-full h-[280px] md:h-[320px] object-cover hover:scale-105 transition">
+        <div class="absolute bottom-2 left-2 text-white font-semibold text-sm md:text-base">Avengers</div>
+      </div>
+
+      <div class="flex-shrink-0 w-48 md:w-56 lg:w-64 snap-start relative group">
+        <img src="https://image.tmdb.org/t/p/w500/rTh4K5uw9HypmpGslcKd4QfHl93.jpg" class="rounded-lg w-full h-[280px] md:h-[320px] object-cover hover:scale-105 transition">
+        <div class="absolute bottom-2 left-2 text-white font-semibold text-sm md:text-base">Cruella</div>
+      </div>
+
+      <div class="flex-shrink-0 w-48 md:w-56 lg:w-64 snap-start relative group">
+        <img src="https://image.tmdb.org/t/p/w500/kOVEVeg59E0wsnXmF9nrh6OmWII.jpg" class="rounded-lg w-full h-[280px] md:h-[320px] object-cover hover:scale-105 transition">
+        <div class="absolute bottom-2 left-2 text-white font-semibold text-sm text-black md:text-base">Star wars</div>
+      </div>
+
+      <div class="flex-shrink-0 w-48 md:w-56 lg:w-64 snap-start relative group">
+        <img src="https://image.tmdb.org/t/p/w500/8UlWHLMpgZm9bx6QYh0NFoq67TZ.jpg" class="rounded-lg w-full h-[280px] md:h-[320px] object-cover hover:scale-105 transition">
+        <div class="absolute bottom-2 left-2 text-white font-semibold text-sm md:text-base">Wonderwoman 1984</div>
+      </div>
+
+      <div class="flex-shrink-0 w-48 md:w-56 lg:w-64 snap-start relative group">
+        <img src="https://pbcdnw.aoneroom.com/image/2026/01/26/90422fe480fa43e2c4f2304dff86a155.jpg?x-oss-process=image/resize%2Cw_250" class="rounded-lg w-full h-[280px] md:h-[320px] object-cover hover:scale-105 transition">
+        <div class="absolute bottom-2 left-2 text-white font-semibold text-sm md:text-base">Furiosa the mad max saga</div>
+      </div>
+
+      <div class="flex-shrink-0 w-48 md:w-56 lg:w-64 snap-start relative group">
+        <img src="https://image.tmdb.org/t/p/w500/jTswp6KyDYKtvC52GbHagrZbGvD.jpg" class="rounded-lg w-full h-[280px] md:h-[320px] object-cover hover:scale-105 transition">
+        <div class="absolute bottom-2 left-2 text-white font-semibold text-sm md:text-base">Luca</div>
+      </div>
+
+      <div class="flex-shrink-0 w-48 md:w-56 lg:w-64 snap-start relative group">
+        <img src="https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg" class="rounded-lg w-full h-[280px] md:h-[320px] object-cover hover:scale-105 transition">
+        <div class="absolute bottom-2 left-2 text-white font-semibold text-sm md:text-base">Dunc</div>
+      </div>
+
+    </div>
+
+    <!-- Left / Right Buttons -->
+    <button id="prev" class="absolute left-0 top-1/2 -translate-y-1/2 bg-black/50 text-white p-3 rounded-full hover:bg-black/70 z-20">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+    <button id="next" class="absolute right-0 top-1/2 -translate-y-1/2 bg-black/50 text-white p-3 rounded-full hover:bg-black/70 z-20">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+
+  </div>
+</section>
+
+<style>
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+</style>
+
+<script>
+const carousel = document.getElementById('carousel');
+const prev = document.getElementById('prev');
+const next = document.getElementById('next');
+
+let isDown = false;
+let startX;
+let scrollLeft;
+
+// Drag functionality
+carousel.addEventListener('mousedown', (e) => {
+  isDown = true;
+  carousel.classList.add('cursor-grabbing');
+  startX = e.pageX - carousel.offsetLeft;
+  scrollLeft = carousel.scrollLeft;
+});
+carousel.addEventListener('mouseleave', () => isDown = false);
+carousel.addEventListener('mouseup', () => isDown = false);
+carousel.addEventListener('mousemove', (e) => {
+  if(!isDown) return;
+  e.preventDefault();
+  const x = e.pageX - carousel.offsetLeft;
+  carousel.scrollLeft = scrollLeft - (x - startX);
+});
+
+// Arrow buttons
+prev.addEventListener('click', () => {
+  carousel.scrollBy({ left: -350, behavior: 'smooth' });
+});
+next.addEventListener('click', () => {
+  carousel.scrollBy({ left: 350, behavior: 'smooth' });
+});
+</script>
+
+<!-- TRENDING -->
+<section class="px-6 md:px-10 py-8">
+<h2 class="text-lg md:text-xl font-semibold mb-4">Trending Movies</h2>
+
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+
+<img src="https://image.tmdb.org/t/p/w500/9Gtg2DzBhmYamXBS1hKAhiwbBKS.jpg" class="rounded hover:scale-110 transition">
+<img src="https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg" class="rounded hover:scale-110 transition">
+<img src="https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg" class="rounded hover:scale-110 transition">
+<img src="https://pbcdnw.aoneroom.com/image/2026/02/26/0af39e05535ac45025f56427b411c4de.jpg?x-oss-process=image/resize%2Cw_250" class="rounded hover:scale-110 trasition">
+<img src="https://image.tmdb.org/t/p/w500/rTh4K5uw9HypmpGslcKd4QfHl93.jpg" class="rounded hover:scale-110 transition">
+<img src="https://image.tmdb.org/t/p/w500/kOVEVeg59E0wsnXmF9nrh6OmWII.jpg" class="rounded hover:scale-110 transition">
+
+</div>
+</section>
+
+<!-- POPULAR -->
+<section class="px-6 md:px-10 py-8">
+<h2 class="text-lg md:text-xl font-semibold mb-4">Popular Movies</h2>
+
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+
+<img src="https://image.tmdb.org/t/p/w500/8UlWHLMpgZm9bx6QYh0NFoq67TZ.jpg" class="rounded hover:scale-110 transition">
+<img src="https://pbcdnw.aoneroom.com/image/2026/01/26/c05d79b2a2d89f8a6529ff5f911b57c9.jpg?x-oss-process=image/resize%2Cw_250" class="rounded hover:scale-110 transition">
+<img src="https://pbcdnw.aoneroom.com/image/2026/02/06/53693f433662244101a4df4c4d38278a.jpg?x-oss-process=image/resize%2Cw_250" class="rounded hover:scale-110 transition">
+<img src="https://pbcdnw.aoneroom.com/image/2026/03/05/5873870f04a554e8299e5d137a6ec7d9.jpeg?x-oss-process=image/resize%2Cw_250" class="rounded hover:scale-110 transition">
+<img src="https://image.tmdb.org/t/p/w500/pIkRyD18kl4FhoCNQuWxWu5cBLM.jpg" class="rounded hover:scale-110 transition">
+<img src="https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg" class="rounded hover:scale-110 transition">
+
+</div>
+</section>
+
+<!-- ACTION -->
+<section class="px-6 md:px-10 py-8">
+<h2 class="text-lg md:text-xl font-semibold mb-4">Action Movies</h2>
+
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+
+<img src="https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg" class="rounded hover:scale-110 transition">
+<img src="https://pbcdnw.aoneroom.com/image/2026/01/26/a69433a9607c59a45a9b021247369629.jpg?x-oss-process=image/resize%2Cw_250" class="rounded hover:scale-110 transition">
+<img src="https://image.tmdb.org/t/p/w500/6DrHO1jr3qVrViUO6s6kFiAGM7.jpg" class="rounded hover:scale-110 transition">
+<img src="https://image.tmdb.org/t/p/w500/jTswp6KyDYKtvC52GbHagrZbGvD.jpg" class="rounded hover:scale-110 transition">
+<img src="https://image.tmdb.org/t/p/w500/9Gtg2DzBhmYamXBS1hKAhiwbBKS.jpg" class="rounded hover:scale-110 transition">
+<img src="https://image.tmdb.org/t/p/w500/kOVEVeg59E0wsnXmF9nrh6OmWII.jpg" class="rounded hover:scale-110 transition">
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-gray-400 pt-10 pb-6 px-6 md:px-20">
+  <div class="max-w-7xl ml-[90px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-[15px]">
+
+    <!-- About -->
+    <div>
+      <h3 class="text-red-600 text-xl font-bold mb-4">MovieFlix</h3>
+      <p class="text-sm">
+        MovieFlix is your ultimate <br> streaming platform. Watch <br> the latest movies, series, and <br> exclusive content anytime, <br> anywhere. 
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="ml-10">
+      <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:text-red-600">Home</a></li>
+        <li><a href="#" class="hover:text-red-600">Movies</a></li>
+        <li><a href="#" class="hover:text-red-600">Series</a></li>
+        <li><a href="#" class="hover:text-red-600">My List</a></li>
+      </ul>
+    </div>
+
+    <!-- Support -->
+    <div>
+      <h4 class="text-white font-semibold mb-4">Support</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:text-red-600">Help Center</a></li>
+        <li><a href="#" class="hover:text-red-600">Account</a></li>
+        <li><a href="#" class="hover:text-red-600">Privacy Policy</a></li>
+        <li><a href="#" class="hover:text-red-600">Terms of Service</a></li>
+      </ul>
+    </div>
+
+    <!-- Social Media -->
+    <div>
+      <h4 class="text-white font-semibold mb-4">Follow Us</h4>
+      <div class="flex gap-4 text-xl">
+        <a href="#" class="hover:text-red-600"><i class="fab fa-facebook-f"></i></a>
+        <img height="30" class="hover:text-red-600" src="https://img.icons8.com/ios-glyphs/30/737373/twitterx--v2.png" alt="twitterx--v2" class="w-[18px]"/>
+        <a href="#" class="hover:text-red-600"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="hover:text-red-600"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom Footer -->
+  <div class="mt-10 border-t border-gray-800 pt-6 text-center text-sm text-gray-500">
+    © 2026 MovieFlix. All Rights Reserved.
+  </div>
+</footer>
+
+</body>
+</html>

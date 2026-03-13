@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<title>MovieFlix Login</title>
+</head>
+
+<body class="bg-black flex items-center justify-center h-screen">
+
+<div class="bg-gray-900 p-8 rounded-lg w-96 text-white">
+
+<h1 class="text-3xl font-bold mb-6 text-center text-red-600">MovieFlix</h1>
+
+<input 
+type="email" 
+placeholder="Email"
+class="w-full p-3 mb-4 bg-gray-800 rounded outline-none"
+/>
+
+<div class="relative">
+
+<input 
+type="password" 
+id="password"
+placeholder="Password"
+class="w-full p-3 bg-gray-800 rounded outline-none"
+/>
+
+<button 
+onclick="togglePassword()" 
+class="absolute right-3 top-3 text-sm text-gray-400">
+Show
+</button>
+
+</div>
+
+<div class="flex items-center justify-between mt-4 text-sm">
+
+<label class="flex items-center gap-2">
+<input type="checkbox"> Remember me
+</label>
+
+<a href="#" class="text-red-500">Forgot password?</a>
+
+</div>
+
+<button 
+onclick="login()"
+class="w-full bg-red-600 hover:bg-red-700 p-3 rounded mt-6">
+Login
+</button>
+
+<p class="text-center mt-4 text-gray-400">
+New here? <a href="#" class="text-red-500">Sign up</a>
+</p>
+
+</div>
+
+<script>
+
+function togglePassword(){
+
+let password = document.getElementById("password");
+
+if(password.type === "password"){
+password.type = "text";
+}
+else{
+password.type = "password";
+}
+
+}
+
+function login(){
+
+window.location.href = "index.html";
+
+}
+
+</script>
+
+</body>
+</html>
